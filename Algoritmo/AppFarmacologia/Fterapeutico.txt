@@ -1,0 +1,39 @@
+morfina|Es un opioide utilizado para aliviar el dolor severo,
+especialmente en cuidados paliativos.
+codeína|Es un opioide usado para tratar el dolor moderado y la tos, disponible en jarabes y tabletas.
+fentanilo|Es un opioide potente para el dolor severo, utilizado comúnmente en anestesia y cuidados paliativos.
+ibuprofeno|Es un AINE para aliviar el dolor, la fiebre y la inflamación, disponible en tabletas y gel.
+aspirina|Es un AINE que reduce el dolor, la fiebre y previene coágulos, también usado para prevención de ataques cardíacos.
+naproxeno|Es un AINE utilizado para el dolor, la fiebre y la inflamación, eficaz para el alivio prolongado.
+penicilinas|Son antibióticos que combaten infecciones bacterianas, efectivos contra muchas bacterias gram-positivas.
+amoxicilina|Es una penicilina usada para infecciones bacterianas comunes como otitis y sinusitis.
+penicilina|Es un antibiótico que trata diversas infecciones bacterianas, particularmente infecciones estreptocócicas.
+penicilinag|Es una forma de penicilina para infecciones bacterianas graves, administrada por vía intravenosa.
+cefalexina|Es una cefalosporina usada para tratar infecciones bacterianas, especialmente del tracto respiratorio y piel.
+ceftriaxona|Es una cefalosporina para infecciones bacterianas graves, frecuentemente usada en infecciones hospitalarias.
+eritromicina|Es un macrólido para infecciones bacterianas y acné severo, también usado para infecciones respiratorias.
+azitromicina|Es un macrólido utilizado para diversas infecciones bacterianas, famoso por su uso en infecciones respiratorias y de transmisión sexual.
+ciprofloxacino|Es una quinolona usada para infecciones bacterianas graves, como las del tracto urinario y respiratorio.
+levofloxacino|Es una quinolona para infecciones respiratorias y urinarias, también eficaz contra la neumonía y bronquitis.
+fluconazol|Es un antifúngico usado para infecciones por hongos y levaduras, particularmente candidiasis.
+itraconazol|Es un antifúngico para infecciones fúngicas sistémicas, también usado para tratar onicomicosis.
+anfotericinab|Es un polieno usado para infecciones fúngicas graves, administrado generalmente por vía intravenosa.
+nistatina|Es un polieno utilizado para infecciones fúngicas tópicas y candidiasis oral.
+ritonavir|Es un antiviral usado en el tratamiento del VIH, también mejora la eficacia de otros antivirales.
+lopinavir|Es un antiviral combinado con ritonavir para el VIH, inhibe la replicación del virus.
+zidovudina|Es un antiviral usado en el tratamiento del VIH, uno de los primeros medicamentos aprobados para el VIH.
+lamivudina|Es un antiviral para el VIH y la hepatitis B, frecuentemente combinado con otros antirretrovirales.
+enalapril|Es un IECA usado para tratar la hipertensión y la insuficiencia cardíaca, mejora la función cardíaca.
+captopril|Es un IECA para la hipertensión y la insuficiencia cardíaca, tiene un inicio de acción rápido.
+losartán|Es un ARA II utilizado para la hipertensión y la insuficiencia cardíaca, también protege los riñones en diabéticos.
+valsartán|Es un ARA II para la hipertensión y la insuficiencia cardíaca, reduce el riesgo de hospitalización por insuficiencia cardíaca.
+metoprolol|Es un betabloqueador usado para la hipertensión y problemas cardíacos, también reduce la frecuencia cardíaca.
+propranolol|Es un betabloqueador para hipertensión, ansiedad y migrañas, también utilizado en el tratamiento del temblor esencial.
+furosemida|Es un diurético usado para tratar la hipertensión y el edema, eficaz para eliminar el exceso de líquido.
+hidroclorotiazida|Es un diurético para la hipertensión y el edema, frecuentemente combinado con otros antihipertensivos.
+fluoxetina|Es un ISRS usado para la depresión, ansiedad y otros trastornos, conocido por tratar el trastorno obsesivo-compulsivo.
+sertralina|Es un ISRS para la depresión, ansiedad y otros trastornos, también eficaz en el tratamiento del trastorno de estrés postraumático.
+amitriptilina|Es un antidepresivo tricíclico usado para la depresión y el dolor neuropático, también ayuda en la migraña crónica.
+nortriptilina|Es un antidepresivo tricíclico para la depresión y el dolor neuropático, menos sedante que la amitriptilina.
+fenelzina|Es un IMAO usado para la depresión resistente, requiere una dieta baja en tiramina.
+tranilcipromina|Es un IMAO para la depresión resistente, conocido por su rápido inicio de acción.
