@@ -1,6 +1,0 @@
-diazepan|Es una benzodiacepina usada para la ansiedad, el insomnio y los espasmos musculares.
-lorazepan|Es una benzodiacepina para la ansiedad y el insomnio, también usado como premedicación antes de procedimientos médicos.
-alprazolam|Es una benzodiacepina para la ansiedad y el trastorno de pánico, conocido por su acción rápida.
-sulfametoxazol|Es una sulfonamida utilizada en combinación con trimetoprima para infecciones bacterianas.
-sulfadiazina|Es una sulfonamida usada para tratar infecciones bacterianas y en el manejo de quemaduras.
-sulfasalazina|Es una sulfonamida utilizada en el tratamiento de la colitis ulcerosa y la artritis reumatoide.
